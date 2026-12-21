@@ -8,7 +8,7 @@
 
     setTimeout(function () {
       loadingScreen.remove();
-    }, 10800);
+    }, 700);
   }
 
   // Website aur uske dependent resources load hone par.

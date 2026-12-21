@@ -7,6 +7,7 @@ Multimedia Solution Cafe (MSC) is a business website for photography, videograph
 ## Main pages
 
 - [Home](https://www.multimediasolutioncafe.shop/): Wedding photography, cinematic wedding films, videography, photo and video editing, wedding albums, and technology services.
+- [Digital Wedding E-Album and Web Invitation](https://www.multimediasolutioncafe.shop/eAlbum.html): Digital wedding photo albums and custom web invitations.
 - [MSC Tech Store](https://www.multimediasolutioncafe.shop/store.html): Enquiries about custom PCs, computer components, cameras, CCTV systems, accessories, and related services. This is an enquiry page; it does not confirm stock or place an order.
 - [Privacy Policy](https://www.multimediasolutioncafe.shop/privacy.html): Information about website enquiries and privacy practices.
 - [Terms and Conditions](https://www.multimediasolutioncafe.shop/terms.html): Website and service enquiry terms.
